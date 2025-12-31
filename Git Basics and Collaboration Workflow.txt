@@ -1,0 +1,163 @@
+  Git Fundamentals and Collaboration
+
+  1.Repository Setup
+
+  Before using Git, it must be installed and configured correctly.
+
+   a) Check Git Installation
+    Command to verify Git installation:
+    git --version
+
+   b) Configure Git User Information
+    Git uses this information to label commits.
+
+    git config --global user.name "Your Name"
+    git config --global user.email "yourmail@example.com"
+
+   c) View Git Configuration
+    Displays all current Git settings.
+
+    git config --list
+
+   d) Initialize a New Repository
+    Creates a hidden .git folder to track changes.
+
+    git init
+
+   e) Clone an Existing Repository
+    Copies a remote repository to your local system.
+
+    git clone https://github.com/user/project.git
+
+  2.Basic Git Commands
+
+   These commands manage file changes and versions.
+
+    a) Check Repository Status
+     Shows staged, unstaged, and untracked files.
+
+     git status
+
+    b) Add Files to Staging Area
+     Stages files before committing.
+
+     git add filename
+     git add .
+
+    c) Commit Changes
+     Saves staged changes with a message.
+
+     git commit -m "Commit message"
+
+    d) View Commit History
+     Displays commit logs.
+
+     git log
+     git log --oneline
+
+    e) View File Differences
+      Shows changes between versions.
+
+      git diff
+      git diff --staged
+
+    f) Remove Files
+      Deletes files from the repository.
+
+      git rm filename
+
+    g) Rename or Move Files
+
+      git mv oldname newname
+  
+  3.Branching and Merging
+
+   Branches allow independent development.
+
+    a) View Branches
+
+     git branch
+
+    b) Create a New Branch
+
+     git branch branch-name
+
+    c) Switch Branches
+
+     git checkout branch-name
+
+    d) Create and Switch Branch Together
+
+     git checkout -b branch-name
+
+    e) Merge Branch
+
+     git merge branch-name
+
+    f) Delete Branch
+
+     git branch -d branch-name
+     git branch -D branch-name
+
+     Merge Conflict Resolution
+     If conflicts occur:
+
+     git status
+     git add .
+     git commit
+
+  4.Working with Remote Repositories
+
+   Used for collaboration and backups.
+
+    a) View Remote Repositories
+
+     git remote -v
+
+    b) Add Remote Repository
+
+     git remote add origin repository-url
+
+    c) Push Changes to Remote
+
+     git push origin branch-name
+     git push -u origin main
+
+    d) Pull Updates from Remote
+
+     git pull origin main
+
+    e) Fetch Changes Only
+
+     git fetch
+  
+    f) Rename Current Branch to Main
+
+     git branch -M main
+
+    g) Delete Remote Branch
+  
+     git push origin --delete branch-name
+
+  5.Git Ignore
+
+   Used to prevent files from being tracked.
+
+    a) Create .gitignore File
+
+      touch .gitignore
+
+    b) Stop Tracking a File
+
+     git rm --cached filename
+
+    c) Common .gitignore Entries
+
+     node_modules/
+     .env 
+     dist/
+     build/
+     *.log
+     .vscode/
+     .idea/
+
